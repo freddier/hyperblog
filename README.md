@@ -1,4 +1,4 @@
-# Hyperblog 💚
+# Hyperblog 
 
 ## En este curso vemos de todo
 * Todos los comandos de Git
