@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Hola estoy cambiando contenido porque quiero
 
 En camara parece alto pero no es tanto
@@ -9,3 +10,22 @@ Hoy oré
 Salmo 51
 
 Desde main
+=======
+Esta es la historia de Freddy Vega
+
+Freddy Vega tiene 32 años y nació en Colombia
+
+Anita Platzi es una persona que contribuye a este proyecto open source y nació en Internet
+
+Experimento 1
+
+Experimento 2
+
+Master 1
+
+Master 2
+
+Mañana nos enfocaremos en su vida laboral
+
+Master 1
+>>>>>>> d5c3473eac103eb324257ec1d28e477b62fc0a62
